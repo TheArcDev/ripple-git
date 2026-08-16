@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Development files — root level only
+/engine.py
+/ripple_old.py
+
+# Old development scripts — root level only
+/dependency_graph.py
+/parse_ast.py
+/read_commit.py
+/read_diff.py
+/semantic_diff.py
+
+# Debug
+/debug.py
+
+# IDE
+.vscode/
+.idea/
