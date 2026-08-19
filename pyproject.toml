@@ -18,6 +18,7 @@ dependencies = [
 
 [project.scripts]
 ripple = "ripple.cli:main"
+ripple-check = "ripple.cli:run_check_for_hook"
 
 [tool.setuptools.packages.find]
 where = ["."]

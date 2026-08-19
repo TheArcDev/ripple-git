@@ -1,0 +1,7 @@
+- id: ripple
+  name: Ripple Semantic Analysis
+  description: Catch semantic breakage before it enters your codebase
+  language: python
+  entry: ripple-check
+  types: [python]
+  pass_filenames: false

@@ -52,6 +52,24 @@ That's it. Every `git commit` now runs semantic analysis automatically.
 
 ---
 
+## Pre-commit Framework Integration
+
+If your project uses the [pre-commit framework](https://pre-commit.com), 
+add Ripple to your `.pre-commit-config.yaml`:
+
+```yaml
+repos:
+  - repo: https://github.com/TheArcDev/ripple-git
+    rev: v0.1.0
+    hooks:
+      - id: ripple
+```
+
+Then install:
+```bash
+pre-commit install
+```
+
 ## What It Looks Like
 
 ```
